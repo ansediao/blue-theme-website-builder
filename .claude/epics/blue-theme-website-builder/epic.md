@@ -2,9 +2,11 @@
 name: blue-theme-website-builder
 status: backlog
 created: 2025-09-05T01:01:42Z
+updated: 2025-09-05T01:58:12Z
+last_sync: 2025-09-05T01:58:12Z
 progress: 0%
 prd: .claude/prds/blue-theme-website-builder.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/ansediao/blue-theme-website-builder/issues/1
 ---
 
 # Epic: blue-theme-website-builder
